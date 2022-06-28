@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-06-22 20:41:08.302634.)
+[//]: # (This file was generated from: doc/template/01-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-06-28 13:11:41.624736.)
 <a id='responsivelayoutgrid'></a>
 # ResponsiveLayoutGrid
 Creates a [Responsive Layout Grid as defined in the Material design guidelines](https://m3.material.io/foundations/adaptive-design/large-screens)
