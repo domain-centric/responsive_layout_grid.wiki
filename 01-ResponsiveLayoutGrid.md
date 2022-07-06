@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-07-06 20:12:42.243912.)
+[//]: # (This file was generated from: doc/template/01-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-07-06 20:39:16.253953.)
 <a id='responsivelayoutgrid'></a>
 # ResponsiveLayoutGrid
 Creates a [Responsive Layout Grid as defined in the Material design guidelines](https://m3.material.io/foundations/adaptive-design/large-screens)
@@ -7,7 +7,7 @@ The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_g
 providing a convenient layout structure for elements within the body region.
 
 As the width of the body region grows or shrinks,
-the number of grid columns and column widths changes in response.
+the number of grid columns and column widths change in response.
 
 The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutgrid) has the following constructor parameters:
  * [minimumColumnWidth]
@@ -23,8 +23,8 @@ The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_g
 The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutgrid) has children, named cells.
 * Cells align with the column grid to create a logical and consistent
   layout experience across screen sizes and orientations:
-  * The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutgrid) set de width of the cells.
-  * The cells can determine their own height
+  * The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutgrid) sets de width of the cells.
+  * The cells can determine their own height, unless the [RowHeight](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#rowheight) is set.
 * Cells are [Widgets](https://docs.flutter.dev/development/ui/widgets-intro)
 * Cells can span one or more columns
 * Cells are separated with gutters (separation space)
@@ -85,13 +85,22 @@ The [RowAlignment](https://github.com/domain-centric/responsive_layout_grid/wiki
 <a id='rowheight'></a>
 ## RowHeight
 The [RowHeight](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#rowheight) is used as a parameter in
-[CellPosition.nextRow]
+[CellPosition](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#cellposition).nextRow.
 It defines how high the following row.
-It can have a [minHeight] and a [maxHeight]
+
+There are 2 types of row heights:
+* highestCell: The row will get the height of the highest
+  [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell)
+* expanded: The row will get the remaining available height.
+  If multiple rows are expanded, the available space is divided
+  among them according to the [minHeight], but also respecting
+  [maxHeight].
+
+Both types can have a [minHeight] and a [maxHeight]
 
 The [minHeight] of the [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell):
 * null= no minimum height ([ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell) can shrink to zero)
-* >0 = [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell) minimum size.
+* &gt;0 = [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell) minimum size.
   Note that the [RenderResponsiveLayout] children now can take up
   more space than available. It is therefore recommended to wrap
   the [RenderResponsiveLayout] inside a [SingleChildScrollView] or
@@ -99,7 +108,7 @@ The [minHeight] of the [ResponsiveLayoutCell](https://github.com/domain-centric/
 
 The [maxHeight] of the [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell):
 * null= no maximum height ([ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell) can shrink to zero)
-* >0 = [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell) maximum size.
+* &gt;0 = [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell) maximum size.
 
 
 <a id='responsivelayoutfactory'></a>
