@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/01-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-07-06 20:39:16.253953.)
+[//]: # (This file was generated from: doc/template/01-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-07-06 20:45:51.970062.)
 <a id='responsivelayoutgrid'></a>
 # ResponsiveLayoutGrid
 Creates a [Responsive Layout Grid as defined in the Material design guidelines](https://m3.material.io/foundations/adaptive-design/large-screens)
@@ -116,6 +116,7 @@ The [maxHeight] of the [ResponsiveLayoutCell](https://github.com/domain-centric/
 The [ResponsiveLayoutFactory](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutfactory) is responsible for creating a [Layout].
 It orders the [children](https://pub.dev/packages/children) into a Layout with a given number of columns.
 
-The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutgrid) uses a [DefaultLayoutFactory] by default, but
-you could create your own [ResponsiveLayoutFactory](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutfactory) if you need to
-do something outside the box.
+The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutgrid) uses a [DefaultLayoutFactory] by default.
+
+You could create your own [ResponsiveLayoutFactory](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutfactory) if you need to
+do something outside the box. See [example](https://github.com/domain-centric/responsive_layout_grid_demo/blob/main/lib/columns_example.dart).
