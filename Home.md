@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-07-07 10:33:44.442842.)
+[//]: # (This file was generated from: doc/template/Home.mdt using the documentation_builder package on: 2022-07-09 17:16:42.063384.)
 <a id='doc-template-badges-mdt'></a>[![Pub Package](https://img.shields.io/pub/v/responsive_layout_grid)](https://pub.dev/packages/responsive_layout_grid)
 [![Code Repository](https://img.shields.io/badge/repository-git%20hub-informational)](https://github.com/domain-centric/responsive_layout_grid)
 [![Github Wiki](https://img.shields.io/badge/documentation-wiki-informational)](https://github.com/domain-centric/responsive_layout_grid/wiki)
@@ -10,16 +10,19 @@
 <a id='table-of-contents'></a>
 # Table of contents
 
-**[01 ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid)**
+**[01 Introduction](https://github.com/domain-centric/responsive_layout_grid/wiki/01-Introduction)**
 
-- [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutgrid)
-- [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutcell)
-  - [ColumnSpan](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#columnspan)
-  - [CellPosition](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#cellposition)
-  - [RowAlignment](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#rowalignment)
-  - [RowHeight](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#rowheight)
-- [ResponsiveLayoutFactory](https://github.com/domain-centric/responsive_layout_grid/wiki/01-ResponsiveLayoutGrid#responsivelayoutfactory)
 
-**[02 Examples](https://github.com/domain-centric/responsive_layout_grid/wiki/02-Examples)**
+**[02 ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid)**
 
-- [Examples](https://github.com/domain-centric/responsive_layout_grid/wiki/02-Examples#examples)
+- [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#responsivelayoutgrid)
+- [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#responsivelayoutcell)
+  - [ColumnSpan](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#columnspan)
+  - [CellPosition](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#cellposition)
+  - [RowAlignment](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#rowalignment)
+  - [RowHeight](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#rowheight)
+- [ResponsiveLayoutFactory](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#responsivelayoutfactory)
+
+**[03 Examples](https://github.com/domain-centric/responsive_layout_grid/wiki/03-Examples)**
+
+- [Examples](https://github.com/domain-centric/responsive_layout_grid/wiki/03-Examples#examples)
