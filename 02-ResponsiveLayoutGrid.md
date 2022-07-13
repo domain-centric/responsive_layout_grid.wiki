@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/02-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-07-09 17:16:42.055404.)
+[//]: # (This file was generated from: doc/template/02-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-07-13 14:51:44.959608.)
 <a id='responsivelayoutgrid'></a>
 # ResponsiveLayoutGrid
 The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#responsivelayoutgrid) has the following constructor parameters:
@@ -76,7 +76,7 @@ The [RowAlignment](https://github.com/domain-centric/responsive_layout_grid/wiki
 ## RowHeight
 The [RowHeight](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#rowheight) is used as a parameter in
 [CellPosition](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#cellposition).nextRow.
-It defines how high the following row.
+It defines the height the following row.
 
 There are 2 types of row heights:
 * highestCell: The row will get the height of the highest
