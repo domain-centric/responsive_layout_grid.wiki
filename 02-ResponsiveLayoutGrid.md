@@ -1,4 +1,4 @@
-[//]: # (This file was generated from: doc/template/02-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2022-07-25 20:21:31.088499.)
+[//]: # (This file was generated from: doc/template/02-ResponsiveLayoutGrid.mdt using the documentation_builder package on: 2023-09-11 15:38:10.859564.)
 <a id='responsivelayoutgrid'></a>
 # ResponsiveLayoutGrid
 The [ResponsiveLayoutGrid](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#responsivelayoutgrid) has the following constructor parameters:
@@ -94,7 +94,7 @@ The [minHeight] of the [ResponsiveLayoutCell](https://github.com/domain-centric/
   Note that the [RenderResponsiveLayout] children now can take up
   more space than available. It is therefore recommended to wrap
   the [RenderResponsiveLayout] inside a [SingleChildScrollView] or
-  other scrollview
+  other scroll view
 
 The [maxHeight] of the [ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#responsivelayoutcell):
 * null= no maximum height ([ResponsiveLayoutCell](https://github.com/domain-centric/responsive_layout_grid/wiki/02-ResponsiveLayoutGrid#responsivelayoutcell) can shrink to zero)
